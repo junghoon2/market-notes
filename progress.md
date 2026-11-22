@@ -1,5 +1,6 @@
 # 블로그 현재 상태
 
+- 11/21 47W·11월 3주차 발행: `content/posts/2026/November-week3-record.md`, 썸네일 `november-week3.svg`. 시트 숫자 대조·pnpm build 통과, 근거 기사 3건(뉴데일리 11/8, 뉴스1 11/18, ZDNet 11/22) 본문 확인 후 링크. 11월 2주차 사용자 수정은 여전히 미커밋으로 별도 처리.
 - 11/15 46W·11월 2주차 발행 완료. 사용자 수정 `content/posts/2026/November-week2-record.md`는 미커밋이며 사이트 반영 전이다. 이번 정리에서 함께 커밋하지 않는다.
 - 다음: 사용자 요청 시 해당 수정 반영·문장 순서 확인. 11/21 47W 초안은 최신 시트와 사용자 답변을 먼저 확인하고 docs/preview/에 작성한다.
 - 트레일링 스탑 [백테스트](docs/research/trailing-stop-backtest.md)·스크립트 실행/수치 대조 완료, 미발행. Yahoo 단일 시세·일부 이벤트만 검산했으며 결과를 확정 투자 원칙으로 보지 않는다.

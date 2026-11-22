@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0f1a"/>
+      <stop offset="0.45" stop-color="#1a2236"/>
+      <stop offset="0.7" stop-color="#2a3349"/>
+      <stop offset="1" stop-color="#121826"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2638"/>
+      <stop offset="1" stop-color="#070a12"/>
+    </linearGradient>
+    <radialGradient id="beam" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.95"/>
+      <stop offset="0.4" stop-color="#ffb347" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softblur"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky)"/>
+
+  <!-- 먹구름 -->
+  <g filter="url(#softblur)" fill="#2e374d" opacity="0.9">
+    <ellipse cx="140" cy="90" rx="190" ry="60"/>
+    <ellipse cx="380" cy="70" rx="220" ry="55"/>
+    <ellipse cx="640" cy="100" rx="210" ry="65"/>
+    <ellipse cx="260" cy="160" rx="170" ry="40" fill="#3a4560"/>
+    <ellipse cx="560" cy="170" rx="190" ry="42" fill="#3a4560"/>
+  </g>
+
+  <!-- 번개 -->
+  <g filter="url(#glow)">
+    <polyline points="250,120 228,190 248,192 220,270 236,272 210,340" fill="none" stroke="#c9d6ff" stroke-width="3" opacity="0.85"/>
+  </g>
+  <polyline points="250,120 228,190 248,192 220,270 236,272 210,340" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+
+  <!-- 빗줄기 -->
+  <g stroke="#8592ad" stroke-width="1" opacity="0.35">
+    <line x1="60" y1="200" x2="45" y2="250"/><line x1="120" y1="230" x2="105" y2="280"/>
+    <line x1="180" y1="210" x2="165" y2="260"/><line x1="320" y1="220" x2="305" y2="270"/>
+    <line x1="380" y1="250" x2="365" y2="300"/><line x1="440" y1="210" x2="425" y2="260"/>
+    <line x1="90" y1="300" x2="75" y2="350"/><line x1="290" y1="310" x2="275" y2="360"/>
+    <line x1="350" y1="330" x2="335" y2="380"/><line x1="150" y1="320" x2="135" y2="370"/>
+  </g>
+
+  <!-- 등대 빛줄기 -->
+  <polygon points="640,262 800,215 800,300" fill="url(#ray)"/>
+  <circle cx="640" cy="262" r="60" fill="url(#beam)"/>
+
+  <!-- 바다 -->
+  <rect y="400" width="800" height="200" fill="url(#sea)"/>
+  <path d="M0 410 Q60 385 120 410 T240 410 T360 405 T480 412 T600 405 T720 410 T800 405 V440 H0Z" fill="#26324a" opacity="0.8"/>
+  <path d="M0 450 Q50 430 100 452 T200 448 T300 455 T400 446 T500 456 T600 448 T700 455 T800 450 V480 H0Z" fill="#1b2538" opacity="0.9"/>
+
+  <!-- 곶과 등대 -->
+  <polygon points="520,420 580,350 700,340 800,370 800,420" fill="#0a0d15"/>
+  <polygon points="628,350 652,350 646,275 634,275" fill="#d9dde6"/>
+  <rect x="630" y="300" width="20" height="8" fill="#a33a3a"/>
+  <rect x="628" y="268" width="24" height="10" fill="#1a1f2b"/>
+  <circle cx="640" cy="262" r="7" fill="#ffe3a3"/>
+  <polygon points="626,258 654,258 640,244" fill="#1a1f2b"/>
+
+  <!-- 수면 반사 -->
+  <ellipse cx="640" cy="470" rx="40" ry="6" fill="#ffd27a" opacity="0.25" filter="url(#glow)"/>
+  <ellipse cx="640" cy="500" rx="26" ry="4" fill="#ffd27a" opacity="0.18" filter="url(#glow)"/>
+  <ellipse cx="640" cy="530" rx="14" ry="3" fill="#ffd27a" opacity="0.12"/>
+</svg>
