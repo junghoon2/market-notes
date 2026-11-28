@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="거친 파도 너머를 비추는 등대">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080f25"/><stop offset="1" stop-color="#21334c"/></linearGradient>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#264b67"/><stop offset="1" stop-color="#080f25"/></linearGradient>
+    <radialGradient id="lamp"><stop stop-color="#ffd793" stop-opacity=".8"/><stop offset="1" stop-color="#ffd793" stop-opacity="0"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v600H0z"/>
+  <g fill="#aac1de" opacity=".4">
+    <circle cx="37" cy="23" r="1.5"/><circle cx="174" cy="84" r=".8"/><circle cx="311" cy="145" r=".8"/>
+    <circle cx="448" cy="206" r="1.5"/><circle cx="585" cy="267" r=".8"/><circle cx="722" cy="38" r=".8"/>
+    <circle cx="59" cy="99" r="1.5"/><circle cx="196" cy="160" r=".8"/><circle cx="333" cy="221" r=".8"/>
+    <circle cx="470" cy="282" r="1.5"/><circle cx="607" cy="53" r=".8"/><circle cx="744" cy="114" r=".8"/>
+    <circle cx="81" cy="175" r="1.5"/><circle cx="218" cy="236" r=".8"/><circle cx="355" cy="7" r=".8"/>
+    <circle cx="492" cy="68" r="1.5"/><circle cx="629" cy="129" r=".8"/><circle cx="766" cy="190" r=".8"/>
+    <circle cx="103" cy="251" r="1.5"/><circle cx="240" cy="22" r=".8"/><circle cx="377" cy="83" r=".8"/>
+  </g>
+  <ellipse cx="610" cy="245" rx="200" ry="72" fill="url(#lamp)"/>
+  <path d="M604 247L240 203L240 279Z" fill="#ffd793" opacity=".08"/>
+  <path d="M0 353Q90 300 170 358T335 354T500 360T665 352T830 354V600H0Z" fill="#314f69"/>
+  <path d="M0 402Q75 305 150 400T300 402T450 404T600 400T800 405V600H0Z" fill="url(#water)"/>
+  <path d="M0 402Q75 305 150 400T300 402T450 404T600 400T800 405" fill="none" stroke="#85afc6" opacity=".35" stroke-width="2"/>
+  <path d="M0 487Q100 390 190 480T375 476T560 481T800 470V600H0Z" fill="#0e2238"/>
+  <path d="M0 487Q100 390 190 480T375 476T560 481T800 470" fill="none" stroke="#6c9bb7" opacity=".35" stroke-width="2"/>
+  <path d="M485 600L532 460L571 419L608 402L647 420L680 468L765 600Z" fill="#091222"/>
+  <path d="M589 423L600 265H620L633 426Z" fill="#6e8092"/>
+  <path d="M610 268H620L633 426H610Z" fill="#394e66"/>
+  <path d="M591 267H629V275H591Z" fill="#132237"/>
+  <path d="M597 237H623V263H597Z" fill="#ffd793"/>
+  <path d="M591 237L610 220L629 237Z" fill="#142236"/>
+  <path d="M602 238V262M617 238V262" stroke="#596775" stroke-width="3"/>
+  <circle cx="610" cy="250" r="16" fill="#ffd793" opacity=".5" filter="url(#blur)"/>
+  <path d="M30 554Q110 510 183 549M244 562Q315 525 390 559M690 542Q740 512 795 538" fill="none" stroke="#49667f" opacity=".4"/>
+</svg>
