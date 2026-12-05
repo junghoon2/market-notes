@@ -1,6 +1,6 @@
 # 블로그 현재 상태
 
-- 49W 썸네일 누락 수정: `public/images/posts/december-week1.svg`를 추가하고 발행본·초안의 `thumbnail`에 연결했다. 기존 SVG 일러스트 형식으로 방파제 안쪽의 세 척의 배를 표현했다. SVG XML·경로 대조·`git diff --check`·Chrome 로컬 이미지 확인 및 `pnpm build`(56개 페이지) 통과. 배포 후 홈 카드 이미지 로딩 확인 예정.
+- 49W 썸네일 누락 수정 완료(`cd41941`): `public/images/posts/december-week1.svg`를 추가하고 발행본·초안의 `thumbnail`에 연결했다. 기존 SVG 일러스트 형식으로 방파제 안쪽의 세 척의 배를 표현했다. SVG XML·경로 대조·`git diff --check`·Chrome 로컬 이미지 확인 및 `pnpm build`(56개 페이지) 통과. Vercel 배포 성공 후 Chrome 홈 카드에서 해당 SVG의 `complete: true`, 자연 크기 800×600과 실제 화면 표시를 확인했다.
 - 12/5 49W [12월 1주차 초안](docs/preview/December-week1-record.md)에 최신 시트의 주간 성과·지수 비교·17종목과 현금/채권 현황·상세 매매 15건을 보완했다. 계좌 +3.32%, 매수 20,967,561원(14건), 매도 2,400,000원(1건), 현금 14.37%. 사용자 수정 본문은 모두 보존했다.
 - 49W 데이터 조회: Google Drive 커넥터의 인증 요청이 반복되어 기존 읽기 전용 스크립트로 전환했다. 주간현황 헤더와 12/5 49W 행, 세부종목 12/5 블록, 11/30~12/4 매매 15건, 입출금내역을 확인했다. 원본 시트는 수정하지 않았다.
 - 49W 검증: `node /tmp/blog-trading-verify-49w.mjs`로 17종목 표의 각 값·15건의 날짜/종목/수량/단가/금액/종류·주간 성과·총자산 합계·매수/매도 합계·국내 보유 수량·사용자 문장 보존·frontmatter·MDX(GFM) 컴파일을 대조해 통과했다. `git diff --check` 통과. 콘텐츠 초안 보완이므로 앱 lint/build/E2E는 실행하지 않았다. 긴 heredoc 셸 실행이 두 차례 exit 137로 종료되어 검증 코드를 임시 파일로 분리한 후 성공했다.
