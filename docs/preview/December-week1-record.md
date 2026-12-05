@@ -3,6 +3,7 @@ title: "12월 1주차 투자 기록 — 더 많이 버는 것보다 덜 잃는 �
 date: "2026-12-05"
 category: "주간리포트"
 tags: ["49W", "12월1주", "AI반도체", "분산투자", "낙폭관리"]
+thumbnail: "/images/posts/december-week1.svg"
 description: "계좌 +3.32%, 코스피 +6.63%, 나스닥 +0.24%. 금융·소매 비중을 늘리고, 더 많이 버는 것보다 덜 잃는 계좌를 목표로 한다."
 draft: true
 ---

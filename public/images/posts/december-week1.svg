@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="거친 파도를 막는 방파제와 잔잔한 항구의 세 척의 배">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0a142b"/><stop offset="1" stop-color="#34495c"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#365c75"/><stop offset="1" stop-color="#101d35"/></linearGradient>
+    <linearGradient id="harbor" x2="0" y2="1"><stop stop-color="#244756"/><stop offset="1" stop-color="#101f31"/></linearGradient>
+    <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#62727d"/><stop offset="1" stop-color="#283b4b"/></linearGradient>
+    <radialGradient id="dawn"><stop stop-color="#e9bd79" stop-opacity=".35"/><stop offset="1" stop-color="#e9bd79" stop-opacity="0"/></radialGradient>
+    <radialGradient id="light"><stop stop-color="#ffdc97" stop-opacity=".7"/><stop offset="1" stop-color="#ffdc97" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v600H0z"/>
+  <ellipse cx="425" cy="225" rx="300" ry="145" fill="url(#dawn)"/>
+  <g fill="#c4d5e4" opacity=".6">
+    <circle cx="76" cy="76" r="1"/><circle cx="138" cy="152" r="1"/><circle cx="206" cy="48" r="1.4"/>
+    <circle cx="275" cy="104" r="1"/><circle cx="358" cy="58" r="1"/><circle cx="430" cy="122" r="1"/>
+    <circle cx="505" cy="50" r="1.5"/><circle cx="581" cy="95" r="1"/><circle cx="687" cy="59" r="1"/>
+    <circle cx="730" cy="160" r="1.3"/><circle cx="49" cy="201" r="1"/><circle cx="624" cy="176" r="1"/>
+  </g>
+  <path d="M0 254L84 227L145 246L215 210L293 241L365 228L453 250L533 221L599 239L683 208L800 253V310H0Z" fill="#263c50"/>
+  <path d="M0 277Q160 253 310 269T590 268T800 275V600H0Z" fill="url(#sea)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-30 316Q20 278 70 316T170 316T270 316T370 316T470 316T570 316T670 316T830 316" stroke="#88acb9" stroke-width="2" opacity=".48"/>
+    <path d="M-35 358Q15 315 65 358T165 358T265 358T365 358T465 358T565 358T665 358T825 358" stroke="#6f99ad" stroke-width="3" opacity=".42"/>
+    <path d="M-20 402Q30 365 80 402T180 402T280 402T380 402T480 402T580 402T680 402T820 402" stroke="#89b3c0" stroke-width="2" opacity=".35"/>
+  </g>
+  <path d="M213 600V450Q213 354 322 354H508Q577 354 597 407L622 600Z" fill="url(#harbor)"/>
+  <path d="M183 600V449Q183 326 320 326H509Q587 326 618 399L594 410Q570 355 507 355H321Q213 355 213 450V600Z" fill="url(#stone)"/>
+  <path d="M183 600V449Q183 326 320 326H509Q587 326 618 399" fill="none" stroke="#9ba3a2" stroke-width="4"/>
+  <path d="M214 600V451Q214 356 322 356H508Q568 356 592 410" fill="none" stroke="#0b1c2c" stroke-width="9"/>
+  <g fill="#172b3d">
+    <path d="M259 472h76l-13 14h-49z"/><path d="M369 430h66l-12 13h-42z"/><path d="M459 504h80l-15 15h-50z"/>
+  </g>
+  <g fill="#d5c4a0">
+    <path d="M296 412v55h-29z"/><path d="M402 378v47h-24z"/><path d="M499 443v55h-30z"/>
+  </g>
+  <g fill="#728f99">
+    <path d="M301 430v37h26z"/><path d="M407 393v32h21z"/><path d="M504 460v38h26z"/>
+  </g>
+  <g stroke="#d8c69e" stroke-width="2"><path d="M298 409v63"/><path d="M404 375v55"/><path d="M501 440v64"/></g>
+  <g fill="none" stroke="#93b1b3" stroke-linecap="round" opacity=".3">
+    <path d="M262 499h71M278 508h40M370 457h62M383 467h35M463 534h73M483 545h35"/>
+    <path d="M251 558h93M382 531h37M359 576h79M535 464h32"/>
+  </g>
+  <g fill="#172738"><path d="M305 302h8v31h-8z"/><path d="M503 302h8v31h-8z"/></g>
+  <g fill="url(#light)"><circle cx="309" cy="301" r="30"/><circle cx="507" cy="301" r="30"/></g>
+  <g fill="#ffdc97"><circle cx="309" cy="301" r="3"/><circle cx="507" cy="301" r="3"/></g>
+</svg>
