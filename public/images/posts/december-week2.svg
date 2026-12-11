@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="세 개의 낙하산을 달고 산 위를 천천히 내려오는 상자">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#112544"/><stop offset="1" stop-color="#f6aa85"/></linearGradient>
+    <g id="chute">
+      <path d="M-94 0L0 135 94 0M-32 0L0 135 32 0" fill="none" stroke="#ffefd6" stroke-width="2"/>
+      <path d="M-96 2a96 96 0 0 1 192 0q-32-20-64 0q-32-20-64 0q-32-20-64 0" fill="currentColor"/>
+      <path d="M-32 2Q-30-96 0-96T32 2Q0-18-32 2" fill="#fff1ce"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H800V600H0Z"/>
+  <circle cx="647" cy="383" r="87" fill="#ffda9d"/>
+  <path fill="#635775" d="M0 420L135 339 326 477 523 375 615 426 800 316V600H0Z"/>
+  <path fill="#303655" d="M0 392L278 490 450 530 800 382V600H0Z"/>
+  <path fill="#132842" d="M0 470L420 578 800 471V600H0Z"/>
+  <path d="M165 320L372 421 400 251 428 421 635 320" fill="none" stroke="#fff1ce" stroke-width="3"/>
+  <use href="#chute" x="165" y="185" color="#51c5bd"/>
+  <use href="#chute" x="400" y="116" color="#f77152"/>
+  <use href="#chute" x="635" y="185" color="#ffb34f"/>
+  <rect x="352" y="416" width="96" height="75" rx="6" fill="#d87545"/>
+  <rect x="347" y="413" width="106" height="19" rx="4" fill="#ffb354"/>
+  <path fill="#ffe1a2" d="M390 413H410V491H390Z"/>
+</svg>

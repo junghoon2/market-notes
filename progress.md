@@ -1,5 +1,7 @@
 # 블로그 현재 상태
 
+- 12/12 50W [덜 내리는 소중함](docs/preview/December-week2-record.md) 초안과 낙하산 썸네일 작성, 미발행. 시트 주간 수치·매수 9건 합계 15,507,218원·frontmatter·MDX(GFM)·SVG XML 검증 통과. 긴 셸 입력 종료 후 패치로 저장했다. 다음은 발행 전 사용자 검토와 메모 속 AI 제품명·EU 소송 출처 확인. 애플 하락 원인으로 단정하지 않았다.
+
 - 49W 썸네일 누락 수정 완료(`cd41941`): `public/images/posts/december-week1.svg`를 추가하고 발행본·초안의 `thumbnail`에 연결했다. 기존 SVG 일러스트 형식으로 방파제 안쪽의 세 척의 배를 표현했다. SVG XML·경로 대조·`git diff --check`·Chrome 로컬 이미지 확인 및 `pnpm build`(56개 페이지) 통과. Vercel 배포 성공 후 Chrome 홈 카드에서 해당 SVG의 `complete: true`, 자연 크기 800×600과 실제 화면 표시를 확인했다.
 - 12/5 49W [12월 1주차 초안](docs/preview/December-week1-record.md)에 최신 시트의 주간 성과·지수 비교·17종목과 현금/채권 현황·상세 매매 15건을 보완했다. 계좌 +3.32%, 매수 20,967,561원(14건), 매도 2,400,000원(1건), 현금 14.37%. 사용자 수정 본문은 모두 보존했다.
 - 49W 데이터 조회: Google Drive 커넥터의 인증 요청이 반복되어 기존 읽기 전용 스크립트로 전환했다. 주간현황 헤더와 12/5 49W 행, 세부종목 12/5 블록, 11/30~12/4 매매 15건, 입출금내역을 확인했다. 원본 시트는 수정하지 않았다.
@@ -8,7 +10,7 @@
 - 49W 발행 리뷰 완료: 사용자가 수정한 [발행본](content/posts/2026/December-week1-record.md)을 기준으로 `draft: true`를 제거했다. 사용자 문장 순서·회고·매매 메모는 유지하고 상세 매매 일지를 독립 제목으로 정리했다. 외국인 순매수는 [연합뉴스 주간 집계](https://www.yna.co.kr/view/AKR20261204160100008)의 11/30~12/4 삼성전자·SK하이닉스 순매수를 확인해 출처를 붙였다. PER는 개인 판단으로 명시하고 띄어쓰기 2곳을 수정했다. 앤트로픽 이유는 매매일지 인용이며 사업 연관성을 검증한 주장은 아니다.
 - 49W 발행 검증: `node /tmp/blog-trading-verify-publish-49w.mjs`로 최종본 표 17종목·매매 15건·주간 수치·합계를 재대조하고 frontmatter·MDX 컴파일 통과. 사용자 최종본과의 diff를 별도 검토했다. `pnpm build` 성공(56개 정적 페이지). `pnpm lint`는 기존 오류 4개(TOC, StockChart, SearchDialog, ThemeToggle), 경고 2개(PostCard, GiscusComments)로 실패했으며 앱 코드는 변경하지 않았다. `git diff --check` 통과.
 - 49W 발행 완료(`71811ed`): GitHub Vercel 상태 `success`, [배포](https://vercel.com/jerrys-projects-15b05578/market-notes/AV23b9GPTHEa2JjjEPXFodYU7cns) 확인. Chrome DevTools로 [공개 글](https://market-notes-drab.vercel.app/blog/December-week1-record)의 제목·성과표·보유현황표·매매 15건·외국인 수급 출처 링크·MDD 목표 문장과 홈 목록 노출을 확인했다. 화면 캡처도 확인했으며 브라우저 오류는 없고 기존 이미지 preload 경고 5건만 있었다. 배포 완료 전 첫 접속의 404는 완료 후 새로고침으로 해소됐다.
-- 다음: 다음 주 사용자 메모와 최신 시트로 초안 작성. 49W는 발행 완료이며 `docs/preview/`는 작성 당시 초안으로 남긴다.
+- 49W는 발행 완료이며 `docs/preview/`는 작성 당시 초안으로 남긴다.
 - 11/21 47W·11월 3주차 발행·사이트 반영 확인(`8b911a8`, `02bef95`). 근거 기사 3건(뉴데일리 11/8, 뉴스1 11/18, ZDNet 11/22) 본문 확인 후 링크, "정부의 감사"→"조사"로 수정.
 - 11월 2주차 사용자 수정(문장 순서)도 `02bef95`로 커밋·반영 완료. 미커밋 변경 없음.
 - 11/28 48W [초안](docs/preview/November-week4-record.md)과 등대·파도 썸네일 작성 완료, 미발행. 사용자 메모와 시트 최신 행을 반영: 계좌 +3.13%, 현금 29.90%, 삼전·닉스 수량 유지, 엔비디아·마이크론·LIG 잔여 물량 전량 매도. 현재 판단은 현금 약 30%로 관망이며 소프트웨어·전통 산업 이동은 미결정이다.
