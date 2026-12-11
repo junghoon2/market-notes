@@ -1,5 +1,7 @@
 # 블로그 현재 상태
 
+- 50W [검토 반영본](docs/preview/December-week2-record.md) 미발행. 바나나 주문 사례, Agent Pay, 테슬라 매수 이유와 현금 비중에 대한 회고를 다듬었다. 엔스케일 공사 중단 시점을 바로잡고 출처가 불명확한 EU 소송 문장은 제외했다. 두 원고 일치, 성과·매매 표 보존, 매수 9건 합계 15,507,218원, MDX(GFM), 썸네일 경로 확인 완료. 상세 조회에서 draft를 거르지 않아 content 원고는 발행 요청 전까지 로컬에만 둔다.
+
 - 12/12 50W [덜 내리는 소중함](docs/preview/December-week2-record.md) 초안과 낙하산 썸네일 작성, 미발행. 시트 주간 수치·매수 9건 합계 15,507,218원·frontmatter·MDX(GFM)·SVG XML 검증 통과. 긴 셸 입력 종료 후 패치로 저장했다. 다음은 발행 전 사용자 검토와 메모 속 AI 제품명·EU 소송 출처 확인. 애플 하락 원인으로 단정하지 않았다.
 
 - 49W 썸네일 누락 수정 완료(`cd41941`): `public/images/posts/december-week1.svg`를 추가하고 발행본·초안의 `thumbnail`에 연결했다. 기존 SVG 일러스트 형식으로 방파제 안쪽의 세 척의 배를 표현했다. SVG XML·경로 대조·`git diff --check`·Chrome 로컬 이미지 확인 및 `pnpm build`(56개 페이지) 통과. Vercel 배포 성공 후 Chrome 홈 카드에서 해당 SVG의 `complete: true`, 자연 크기 800×600과 실제 화면 표시를 확인했다.
