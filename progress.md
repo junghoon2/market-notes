@@ -1,8 +1,9 @@
 # 블로그 현재 상태
 
-- 50W [검토 반영본](docs/preview/December-week2-record.md) 미발행. 바나나 주문 사례, Agent Pay, 테슬라 매수 이유와 현금 비중에 대한 회고를 다듬었다. 엔스케일 공사 중단 시점을 바로잡고 출처가 불명확한 EU 소송 문장은 제외했다. 두 원고 일치, 성과·매매 표 보존, 매수 9건 합계 15,507,218원, MDX(GFM), 썸네일 경로 확인 완료. 상세 조회에서 draft를 거르지 않아 content 원고는 발행 요청 전까지 로컬에만 둔다.
+- 12/12 50W [덜 내리는 소중함](https://market-notes-drab.vercel.app/blog/December-week2-record) 발행 완료(`3964dd1`). 사용자 최종 원고에서 `draft: true`만 제거했다. [Vercel 배포](https://vercel.com/jerrys-projects-15b05578/market-notes/Es7tuWWvJe6x31V8e1AbX1sLWj7k) 성공. Chrome에서 홈 카드·썸네일(800×600), 본문 최종 문장·성과표 3행·매수 9건 및 합계 15,507,218원 확인.
+- 50W 검증은 `pnpm build`(57개 페이지), 생성 HTML, `git diff --cached --check` 통과. `pnpm lint`는 기존 앱 오류 4개와 경고 2개로 실패. 앱 코드 변경 없음. 다음 주 기록은 새 메모와 시트 기준으로 작성한다.
 
-- 12/12 50W [덜 내리는 소중함](docs/preview/December-week2-record.md) 초안과 낙하산 썸네일 작성, 미발행. 시트 주간 수치·매수 9건 합계 15,507,218원·frontmatter·MDX(GFM)·SVG XML 검증 통과. 긴 셸 입력 종료 후 패치로 저장했다. 다음은 발행 전 사용자 검토와 메모 속 AI 제품명·EU 소송 출처 확인. 애플 하락 원인으로 단정하지 않았다.
+- 50W [초안](docs/preview/December-week2-record.md)과 낙하산 썸네일은 작성 당시 기록으로 보존했다. 시트 주간 수치·매수 합계·frontmatter·MDX(GFM)·SVG XML 검증 통과. 엔스케일 공사 중단 시점을 바로잡고 출처가 불명확한 EU 소송 문장은 제외했다.
 
 - 49W 썸네일 누락 수정 완료(`cd41941`): `public/images/posts/december-week1.svg`를 추가하고 발행본·초안의 `thumbnail`에 연결했다. 기존 SVG 일러스트 형식으로 방파제 안쪽의 세 척의 배를 표현했다. SVG XML·경로 대조·`git diff --check`·Chrome 로컬 이미지 확인 및 `pnpm build`(56개 페이지) 통과. Vercel 배포 성공 후 Chrome 홈 카드에서 해당 SVG의 `complete: true`, 자연 크기 800×600과 실제 화면 표시를 확인했다.
 - 12/5 49W [12월 1주차 초안](docs/preview/December-week1-record.md)에 최신 시트의 주간 성과·지수 비교·17종목과 현금/채권 현황·상세 매매 15건을 보완했다. 계좌 +3.32%, 매수 20,967,561원(14건), 매도 2,400,000원(1건), 현금 14.37%. 사용자 수정 본문은 모두 보존했다.
