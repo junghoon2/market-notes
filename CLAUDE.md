@@ -19,6 +19,8 @@ pnpm lint       # ESLint 실행
 - `docs/preview/`: 검토 전 콘텐츠 초안
 - `content/posts/YYYY/`: 검토 후 발행본
 
+주간 투자 기록은 [콘텐츠 운영 규칙](AGENTS.md#콘텐츠-운영-규칙)에 따라 매주 종목별 주간 성과 6열 표와 해설을 포함한다.
+
 ## 아키텍처 개요
 
 Next.js App Router 기반의 정적 블로그. 콘텐츠는 `content/posts/` 의 Markdown/MDX 파일로 관리한다.
