@@ -2,14 +2,14 @@
 
 ## 현재 상태
 
-- 2026년 12월 2주차(50W) [덜 내리는 소중함](https://market-notes-drab.vercel.app/blog/December-week2-record) 발행 완료(`3964dd1`). Vercel 배포 성공. Chrome에서 홈 카드·썸네일·본문·성과표·매수 9건을 확인했다.
-- `pnpm build` 57개 페이지 통과. `pnpm lint`는 기존 오류 4개(TOC, StockChart, SearchDialog, ThemeToggle)와 경고 2개(PostCard, GiscusComments)로 실패했다. 앱 코드는 변경하지 않았다.
+- 51W(2026-12-19) [그동안 미룬 손해](docs/preview/December-week3-record.md) 초안과 [썸네일](public/images/posts/december-week3.svg)을 작성했다. 검토 대기 중이며 미발행이다.
+- 주간현황과 성과표, 매매일지 5건, 삼전·닉스 수량과 비중, 11월 인용문을 대조했다. MDX 컴파일과 썸네일 렌더링을 확인했다. 금융주는 수요일 거래가 대비 반등과 주간 등락을 구분했다.
+- 세부종목에서 달러당 1,346원 기준으로 TSMC와 마벨의 평가금을 주가로 나누면 정수 주식 수가 나오지 않는다. 원인 미확인. 마벨의 주간 등락은 시트의 주가 기준이다.
 
-## 다음 주 기록
+## 다음 작업
 
-- 51W 메모와 최신 시트를 받아 [작성 절차](README.md)에 따라 초안을 만든다. 문체와 전주 비교는 사용자 수정이 반영된 [50W 발행본](content/posts/2026/December-week2-record.md)을 기준으로 한다.
-- 전주 평가금 128,570,784원, 주간 -1.55%, 순수 현금 2.59%. 현금을 줄인 뒤에도 하락장에서 시장보다 덜 내렸는지 살펴본다. 시트의 현금성 합계에는 ETF·채권이 포함될 수 있다.
-- 초안은 `docs/preview/`에 둔다. [상세 조회](src/lib/mdx.ts)는 draft를 걸러내지 않아 발행 승인 전에 `content/posts/`를 푸시하면 직접 주소로 노출될 수 있다.
+- 검토 후 발행 승인이 있으면 [작성 절차](README.md)에 따라 draft를 제거한 발행본을 만든다. [상세 조회](src/lib/mdx.ts)는 draft를 걸러내지 않으므로 승인 전에는 초안만 유지한다.
+- 직전 [50W 발행본](content/posts/2026/December-week2-record.md) 배포 검증 완료. 당시 빌드는 통과했고 lint는 기존 오류 4개와 경고 2개가 있었다.
 
 ## 별도 확인 사항
 
