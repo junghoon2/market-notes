@@ -5,11 +5,13 @@
 - 2026-12-19 [그동안 미룬 손해](https://market-notes-drab.vercel.app/blog/December-week3-record) 발행(8930163). 홈·본문·썸네일·RSS·사이트맵 HTTP 200, 본문 종목 19행과 매매 5건 확인. Chrome 연결 실패로 화면 배치는 미확인이다.
 - `pnpm build` 58개 페이지 통과. `pnpm lint`는 기존 앱 오류 4개와 경고 2개로 실패했다.
 
-## 52W 초안 검토 대기
+## 52W 발행 승인
 
-- 2026-12-26 [시장보다 덜 오른 한 주](docs/preview/December-week4-record.md)와 [목표 비중 썸네일](public/images/posts/december-week4.svg) 작성. 검토와 발행 승인 후 [작성 절차](README.md)에 따라 발행한다.
+- 2026-12-26 [시장보다 덜 오른 한 주](content/posts/2026/December-week4-record.md)와 [목표 비중 썸네일](public/images/posts/december-week4.svg) 발행 승인. 발행본과 초안 일치 확인.
 - 주간 +0.37%. 세부종목 원화·달러 합산 후 17행의 평가금 합계 134,482,306원이 세부종목·주간현황과 일치했다. 종목별 수치·정렬과 매매일지 10건 대조, frontmatter·링크·SVG XML 검사 통과.
 - AI Agent 네 종목 30.62%, 삼전·닉스 30.09%. 앤트로픽 주가는 세부종목 157.14달러와 매매일지 157.05달러가 다르다. 주간 변동과 고점 대비는 세부종목 표시값을 사용했다.
+
+- `pnpm build` 59개 페이지 통과. `pnpm lint`는 기존 앱 오류 4개와 경고 2개로 실패했다.
 
 ## 남은 확인 사항
 
