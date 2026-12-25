@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import type { Post } from "@/types";
 
@@ -11,19 +11,18 @@ type SearchDialogProps = {
 
 /** 글 검색 다이얼로그 컴포넌트 (Cmd+K로 열기) */
 export default function SearchDialog({ posts }: SearchDialogProps) {
-  const [isOpen, setIsOpen] = useState(false);
-  const [query, setQuery] = useState("");
-  const inputRef = useRef<HTMLInputElement>(null);
+  // null이면 닫힌 상태, 빈 문자열이면 검색어 없이 열린 상태다.
+  const [query, setQuery] = useState<string | null>(null);
 
   // Cmd+K (Mac) / Ctrl+K (Windows) 단축키
   useEffect(() => {
     function handleKeyDown(e: KeyboardEvent) {
       if ((e.metaKey || e.ctrlKey) && e.key === "k") {
         e.preventDefault();
-        setIsOpen((prev) => !prev);
+        setQuery((prev) => (prev === null ? "" : null));
       }
       if (e.key === "Escape") {
-        setIsOpen(false);
+        setQuery(null);
       }
     }
 
@@ -31,17 +30,8 @@ export default function SearchDialog({ posts }: SearchDialogProps) {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, []);
 
-  // 다이얼로그 열릴 때 입력 필드에 포커스
-  useEffect(() => {
-    if (isOpen) {
-      setTimeout(() => inputRef.current?.focus(), 100);
-    } else {
-      setQuery("");
-    }
-  }, [isOpen]);
-
   // 검색어로 포스트 필터링 (제목, 설명, 태그, 카테고리)
-  const filtered = query.trim()
+  const filtered = query?.trim()
     ? posts.filter((post) => {
         const q = query.toLowerCase();
         return (
@@ -53,10 +43,10 @@ export default function SearchDialog({ posts }: SearchDialogProps) {
       })
     : [];
 
-  if (!isOpen) {
+  if (query === null) {
     return (
       <button
-        onClick={() => setIsOpen(true)}
+        onClick={() => setQuery("")}
         className="flex h-9 items-center gap-2 rounded-md border border-zinc-200 px-3 text-sm text-zinc-500 transition-colors hover:border-zinc-400 dark:border-zinc-700 dark:text-zinc-400 dark:hover:border-zinc-500"
         aria-label="검색"
       >
@@ -74,7 +64,7 @@ export default function SearchDialog({ posts }: SearchDialogProps) {
       {/* 배경 오버레이 */}
       <div
         className="absolute inset-0 bg-black/50 backdrop-blur-sm"
-        onClick={() => setIsOpen(false)}
+        onClick={() => setQuery(null)}
       />
 
       {/* 검색 다이얼로그 */}
@@ -84,7 +74,7 @@ export default function SearchDialog({ posts }: SearchDialogProps) {
           <div className="flex items-center border-b border-zinc-200 px-4 dark:border-zinc-700">
             <span className="text-zinc-400">🔍</span>
             <input
-              ref={inputRef}
+              autoFocus
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
@@ -92,7 +82,7 @@ export default function SearchDialog({ posts }: SearchDialogProps) {
               className="flex-1 bg-transparent px-3 py-4 text-sm text-zinc-900 outline-none placeholder:text-zinc-400 dark:text-zinc-50"
             />
             <button
-              onClick={() => setIsOpen(false)}
+              onClick={() => setQuery(null)}
               className="rounded px-2 py-1 text-xs text-zinc-400 hover:text-zinc-600 dark:hover:text-zinc-300"
             >
               ESC
@@ -110,7 +100,7 @@ export default function SearchDialog({ posts }: SearchDialogProps) {
               <Link
                 key={post.slug}
                 href={`/blog/${post.slug}`}
-                onClick={() => setIsOpen(false)}
+                onClick={() => setQuery(null)}
                 className="block rounded-lg px-4 py-3 transition-colors hover:bg-zinc-100 dark:hover:bg-zinc-800"
               >
                 <p className="text-sm font-medium text-zinc-900 dark:text-zinc-50">

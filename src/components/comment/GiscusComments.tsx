@@ -16,7 +16,8 @@ export default function GiscusComments() {
 
   useEffect(() => {
     // 환경 변수가 없으면 스크립트 로드 생략
-    if (!repo || !repoId || !categoryId || !ref.current) return;
+    const container = ref.current;
+    if (!repo || !repoId || !categoryId || !container) return;
 
     const script = document.createElement("script");
     script.src = "https://giscus.app/client.js";
@@ -35,11 +36,11 @@ export default function GiscusComments() {
     script.crossOrigin = "anonymous";
     script.async = true;
 
-    ref.current.appendChild(script);
+    container.appendChild(script);
 
     return () => {
       // 클린업: 기존 giscus 프레임 제거
-      const iframe = ref.current?.querySelector("iframe.giscus-frame");
+      const iframe = container.querySelector("iframe.giscus-frame");
       iframe?.remove();
       script.remove();
     };

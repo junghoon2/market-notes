@@ -1,50 +1,53 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 
 type Theme = "light" | "dark" | "system";
 
+function subscribeTheme(onChange: () => void) {
+  window.addEventListener("storage", onChange);
+  window.addEventListener("themechange", onChange);
+  return () => {
+    window.removeEventListener("storage", onChange);
+    window.removeEventListener("themechange", onChange);
+  };
+}
+
+function readTheme(): Theme {
+  const saved = localStorage.getItem("theme");
+  return saved === "light" || saved === "dark" ? saved : "system";
+}
+
 /** 다크모드 토글 버튼 컴포넌트 */
 export default function ThemeToggle() {
-  const [theme, setTheme] = useState<Theme>("system");
-  const [mounted, setMounted] = useState(false);
+  const theme = useSyncExternalStore(subscribeTheme, readTheme, () => null);
 
-  // 초기 테마 로드
   useEffect(() => {
-    setMounted(true);
-    const saved = localStorage.getItem("theme") as Theme | null;
-    if (saved) {
-      setTheme(saved);
-      applyTheme(saved);
+    if (!theme) return;
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    function applyTheme() {
+      document.documentElement.classList.toggle(
+        "dark",
+        theme === "dark" || (theme === "system" && media.matches)
+      );
     }
-  }, []);
 
-  // 테마 변경 시 적용
-  function applyTheme(newTheme: Theme) {
-    const root = document.documentElement;
-
-    if (newTheme === "dark") {
-      root.classList.add("dark");
-    } else if (newTheme === "light") {
-      root.classList.remove("dark");
-    } else {
-      // system: 시스템 설정 따르기
-      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-      root.classList.toggle("dark", prefersDark);
-    }
-  }
+    applyTheme();
+    if (theme !== "system") return;
+    media.addEventListener("change", applyTheme);
+    return () => media.removeEventListener("change", applyTheme);
+  }, [theme]);
 
   function toggleTheme() {
     // light → dark → system 순환
     const next: Theme =
       theme === "light" ? "dark" : theme === "dark" ? "system" : "light";
-    setTheme(next);
     localStorage.setItem("theme", next);
-    applyTheme(next);
+    window.dispatchEvent(new Event("themechange"));
   }
 
   // 서버 렌더링 시 빈 버튼 표시 (hydration mismatch 방지)
-  if (!mounted) {
+  if (!theme) {
     return (
       <button className="flex h-9 w-9 items-center justify-center rounded-md" aria-label="테마 변경" />
     );

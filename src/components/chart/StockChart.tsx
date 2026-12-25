@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
 import {
   createChart,
   ColorType,
@@ -18,6 +18,14 @@ type StockChartProps = {
   height?: number;
 };
 
+const darkMode = "(prefers-color-scheme: dark)";
+
+function subscribeDarkMode(onChange: () => void) {
+  const media = window.matchMedia(darkMode);
+  media.addEventListener("change", onChange);
+  return () => media.removeEventListener("change", onChange);
+}
+
 /** 인터랙티브 캔들스틱 차트 컴포넌트 */
 export default function StockChart({
   data,
@@ -25,18 +33,11 @@ export default function StockChart({
   height = 400,
 }: StockChartProps) {
   const chartContainerRef = useRef<HTMLDivElement>(null);
-  // 다크모드 감지 상태
-  const [isDark, setIsDark] = useState(false);
-
-  // 다크모드 감지
-  useEffect(() => {
-    const mq = window.matchMedia("(prefers-color-scheme: dark)");
-    setIsDark(mq.matches);
-
-    const handler = (e: MediaQueryListEvent) => setIsDark(e.matches);
-    mq.addEventListener("change", handler);
-    return () => mq.removeEventListener("change", handler);
-  }, []);
+  const isDark = useSyncExternalStore(
+    subscribeDarkMode,
+    () => window.matchMedia(darkMode).matches,
+    () => false
+  );
 
   // 차트 생성 및 데이터 바인딩
   useEffect(() => {

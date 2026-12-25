@@ -149,7 +149,9 @@ curl https://your-domain.com/robots.txt
 # 1. 새 글 작성
 # content/posts/2026/new-post.mdx 파일 생성
 
-# 2. 로컬 확인
+# 2. 로컬 확인 (컴포넌트 변경 시 경고까지 검사)
+pnpm lint --max-warnings=0
+pnpm build
 pnpm dev
 
 # 3. 커밋 & 푸시 → 자동 배포

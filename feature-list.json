@@ -4,21 +4,21 @@
     "title": "React hooks lint 오류 수정",
     "description": "TOC, StockChart, SearchDialog, ThemeToggle에서 발생하는 React hooks lint 오류를 수정한다.",
     "priority": 1,
-    "passes": false
+    "passes": true
   },
   {
     "id": "next-image-or-lint-warning",
     "title": "Next Image 전환 또는 lint 경고 처리",
     "description": "PostCard의 img 사용을 next/image로 전환하거나 의도된 예외로 관리한다.",
     "priority": 2,
-    "passes": false
+    "passes": true
   },
   {
     "id": "giscus-cleanup-ref-warning",
     "title": "Giscus cleanup ref 경고 처리",
     "description": "GiscusComments의 effect cleanup에서 ref.current 변경 가능성 경고를 제거한다.",
     "priority": 3,
-    "passes": false
+    "passes": true
   },
   {
     "id": "ops-docs-consistency",

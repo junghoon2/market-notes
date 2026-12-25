@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { formatDate } from "@/lib/utils";
 import type { Post } from "@/types";
@@ -33,14 +34,16 @@ export default function PostCard({
       <Link href={`/blog/${post.slug}`} className="block">
         {/* 이미지 / 그라디언트 영역 */}
         <div
-          className={`w-full overflow-hidden ${large ? "aspect-[3/4]" : "aspect-[4/3]"}`}
+          className={`relative w-full overflow-hidden ${large ? "aspect-[3/4]" : "aspect-[4/3]"}`}
           style={post.frontmatter.thumbnail ? undefined : getGradientStyle(post.frontmatter.category)}
         >
           {post.frontmatter.thumbnail ? (
-            <img
+            <Image
+              fill
+              sizes="(min-width: 1152px) 352px, (min-width: 768px) 33vw, 100vw"
               src={post.frontmatter.thumbnail}
               alt={post.frontmatter.title}
-              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+              className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
           ) : (
             <div className="flex h-full w-full items-end p-4">
